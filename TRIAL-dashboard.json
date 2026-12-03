@@ -4,11 +4,11 @@
     "Company ": "NVIDIA Corp",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 8.39,
-    "Avg. 5Y Price Change": 1.32,
-    "Last Close": 151.72,
-    "Fair Value": 455.8508016331318,
-    "Over/UnderValued %": -66.7171803896258
+    "EPS (ttm)": 9.31,
+    "Avg. 5Y Price Change": 0.79,
+    "Last Close": 150.57,
+    "Fair Value": 541.0309167428026,
+    "Over/UnderValued %": -72.16979744771618
   },
   {
     "Ticker": "AAPL",
@@ -16,21 +16,21 @@
     "Industry": "Consumer Electronics",
     "Metric": "EPS",
     "EPS (ttm)": 8.97,
-    "Avg. 5Y Price Change": 0.25,
-    "Last Close": 350.95,
+    "Avg. 5Y Price Change": 0.23,
+    "Last Close": 346.85,
     "Fair Value": 85.10468158027973,
-    "Over/UnderValued %": 312.3744939565362
+    "Over/UnderValued %": 307.55689764588857
   },
   {
     "Ticker": "MSFT",
     "Company ": "Microsoft Corp",
     "Industry": "Software - Infrastructure",
     "Metric": "EPS",
-    "EPS (ttm)": 18.04,
+    "EPS (ttm)": 19.15,
     "Avg. 5Y Price Change": 0.1,
-    "Last Close": 476.54,
-    "Fair Value": 260.5933337134983,
-    "Over/UnderValued %": 82.86730255499091
+    "Last Close": 467.11,
+    "Fair Value": 301.219106410299,
+    "Over/UnderValued %": 55.073164370833894
   },
   {
     "Ticker": "AMZN",
@@ -38,32 +38,32 @@
     "Industry": "Specialty Retail",
     "Metric": "EPS",
     "EPS (ttm)": 12.37,
-    "Avg. 5Y Price Change": 0.09,
-    "Last Close": 262.47,
+    "Avg. 5Y Price Change": 0.11,
+    "Last Close": 258.78,
     "Fair Value": 257.0713356881336,
-    "Over/UnderValued %": 2.1000646755948704
+    "Over/UnderValued %": 0.6646654350989989
   },
   {
     "Ticker": "MU",
     "Company ": "Micron Technology Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 75.51,
-    "Avg. 5Y Price Change": 2.14,
-    "Last Close": 719.51,
-    "Fair Value": 1611.348152188665,
-    "Over/UnderValued %": -55.34732832115129
+    "EPS (ttm)": 74.22,
+    "Avg. 5Y Price Change": 1.56,
+    "Last Close": 761.1,
+    "Fair Value": 1583.8201543562805,
+    "Over/UnderValued %": -51.94530149735734
   },
   {
     "Ticker": "AMD",
     "Company ": "Advanced Micro Devices Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 6.62,
-    "Avg. 5Y Price Change": 0.52,
-    "Last Close": 457.75,
-    "Fair Value": 457.21695333995916,
-    "Over/UnderValued %": 0.11658506014420311
+    "EPS (ttm)": 4.6,
+    "Avg. 5Y Price Change": 0.44,
+    "Last Close": 490.43,
+    "Fair Value": 361.361625,
+    "Over/UnderValued %": 35.717233394663864
   },
   {
     "Ticker": "GOOGL",
@@ -71,10 +71,10 @@
     "Industry": "Internet Content & Information",
     "Metric": "EPS",
     "EPS (ttm)": 19.16,
-    "Avg. 5Y Price Change": 0.18,
-    "Last Close": 291.63,
-    "Fair Value": 256.8168421994546,
-    "Over/UnderValued %": 13.555636578347174
+    "Avg. 5Y Price Change": 0.21,
+    "Last Close": 291.71,
+    "Fair Value": 278.08998745876096,
+    "Over/UnderValued %": 4.897699721482707
   },
   {
     "Ticker": "GOOG",
@@ -82,76 +82,76 @@
     "Industry": "Internet Content & Information",
     "Metric": "EPS",
     "EPS (ttm)": 19.16,
-    "Avg. 5Y Price Change": 0.18,
-    "Last Close": 288.49,
-    "Fair Value": 256.8168421994546,
-    "Over/UnderValued %": 12.33297533342721
+    "Avg. 5Y Price Change": 0.2,
+    "Last Close": 287.74,
+    "Fair Value": 278.08998745876096,
+    "Over/UnderValued %": 3.470104274311603
   },
   {
     "Ticker": "AVGO",
     "Company ": "Broadcom Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 9.76,
-    "Avg. 5Y Price Change": 0.99,
-    "Last Close": 340.36,
-    "Fair Value": 135.1043810244033,
-    "Over/UnderValued %": 151.92373290879613
+    "EPS (ttm)": 7.83,
+    "Avg. 5Y Price Change": 1.02,
+    "Last Close": 344.08,
+    "Fair Value": 108.38804338330715,
+    "Over/UnderValued %": 217.45198940734065
   },
   {
     "Ticker": "META",
     "Company ": "Meta Platforms Inc",
     "Industry": "Internet Content & Information",
     "Metric": "EPS",
-    "EPS (ttm)": 26.55,
-    "Avg. 5Y Price Change": 0.17,
-    "Last Close": 646.3,
-    "Fair Value": 427.14483386300776,
-    "Over/UnderValued %": 51.30699209329048
+    "EPS (ttm)": 29.32,
+    "Avg. 5Y Price Change": 0.22,
+    "Last Close": 627.51,
+    "Fair Value": 471.7094737801651,
+    "Over/UnderValued %": 33.02891607651788
   },
   {
     "Ticker": "TSLA",
     "Company ": "Tesla Inc",
     "Industry": "Auto - Manufacturers",
     "Metric": "EPS",
-    "EPS (ttm)": 1.74,
-    "Avg. 5Y Price Change": 0,
-    "Last Close": 424.59,
-    "Fair Value": 43.38869277122963,
-    "Over/UnderValued %": 878.5729250675628
+    "EPS (ttm)": 0.91,
+    "Avg. 5Y Price Change": 0.05,
+    "Last Close": 424.76,
+    "Fair Value": 28.087437890035368,
+    "Over/UnderValued %": 1412.2774874054742
   },
   {
     "Ticker": "WMT",
     "Company ": "Walmart Inc",
     "Industry": "Discount Stores",
     "Metric": "EPS",
-    "EPS (ttm)": 2.7,
-    "Avg. 5Y Price Change": 0.31,
-    "Last Close": 126.64,
-    "Fair Value": 24.776507303004827,
-    "Over/UnderValued %": 411.12934705143635
+    "EPS (ttm)": 2.61,
+    "Avg. 5Y Price Change": 0.35,
+    "Last Close": 126.04,
+    "Fair Value": 23.950623726238,
+    "Over/UnderValued %": 426.24934298442804
   },
   {
     "Ticker": "INTC",
     "Company ": "Intel Corp",
     "Industry": "Semiconductors",
-    "Metric": "EPS",
-    "EPS (ttm)": 0.57,
-    "Avg. 5Y Price Change": 0.04,
-    "Last Close": 60.5,
-    "Fair Value": 1.4193920531694315,
-    "Over/UnderValued %": 4162.388243255732
+    "Metric": "P.Change",
+    "EPS (ttm)": -2.41,
+    "Avg. 5Y Price Change": 0.05,
+    "Last Close": 63.06,
+    "Fair Value": 23.4234366016608,
+    "Over/UnderValued %": 169.21754084338266
   },
   {
     "Ticker": "CSCO",
     "Company ": "Cisco Systems Inc",
     "Industry": "Communication Equipment",
     "Metric": "EPS",
-    "EPS (ttm)": 4.09,
-    "Avg. 5Y Price Change": 0.15,
-    "Last Close": 101.44,
-    "Fair Value": 31.516701242850345,
-    "Over/UnderValued %": 221.86109586266411
+    "EPS (ttm)": 3.75,
+    "Avg. 5Y Price Change": 0.16,
+    "Last Close": 109.06,
+    "Fair Value": 28.89673096838357,
+    "Over/UnderValued %": 277.41293338448736
   },
   {
     "Ticker": "COST",
@@ -160,31 +160,31 @@
     "Metric": "EPS",
     "EPS (ttm)": 20.76,
     "Avg. 5Y Price Change": 0.21,
-    "Last Close": 1090.29,
+    "Last Close": 1095.26,
     "Fair Value": 258.1805051409225,
-    "Over/UnderValued %": 322.2975702231614
+    "Over/UnderValued %": 324.2225800132256
   },
   {
     "Ticker": "AMAT",
     "Company ": "Applied Materials Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 10.91,
-    "Avg. 5Y Price Change": 0.32,
-    "Last Close": 331.23,
-    "Fair Value": 113.15664693622824,
-    "Over/UnderValued %": 192.71811154555644
+    "EPS (ttm)": 12.62,
+    "Avg. 5Y Price Change": 0.25,
+    "Last Close": 344.08,
+    "Fair Value": 139.5085351072323,
+    "Over/UnderValued %": 146.63723960367386
   },
   {
     "Ticker": "LRCX",
     "Company ": "Lam Research Corp",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 6.76,
-    "Avg. 5Y Price Change": 0.58,
-    "Last Close": 199.11,
-    "Fair Value": 57.493692122823276,
-    "Over/UnderValued %": 246.3162525284392
+    "EPS (ttm)": 6.71,
+    "Avg. 5Y Price Change": 0.4,
+    "Last Close": 210.94,
+    "Fair Value": 57.06844292073137,
+    "Over/UnderValued %": 269.6263454971038
   },
   {
     "Ticker": "NFLX",
@@ -192,10 +192,10 @@
     "Industry": "Entertainment",
     "Metric": "EPS",
     "EPS (ttm)": 3.46,
-    "Avg. 5Y Price Change": -0.02,
-    "Last Close": 60.2,
-    "Fair Value": 59.671091368940324,
-    "Over/UnderValued %": 0.8863733156638354
+    "Avg. 5Y Price Change": 0,
+    "Last Close": 59.78,
+    "Fair Value": 64.13967226311581,
+    "Over/UnderValued %": -6.797153944334832
   },
   {
     "Ticker": "PLTR",
@@ -203,64 +203,64 @@
     "Industry": "Software - Infrastructure",
     "Metric": "EPS",
     "EPS (ttm)": 1.43,
-    "Avg. 5Y Price Change": 1.17,
-    "Last Close": 183.84,
-    "Fair Value": 65.54695280040573,
-    "Over/UnderValued %": 180.47070404600416
+    "Avg. 5Y Price Change": 1.74,
+    "Last Close": 181.77,
+    "Fair Value": 71.05194522043763,
+    "Over/UnderValued %": 155.82691569676413
   },
   {
     "Ticker": "PANW",
     "Company ": "Palo Alto Networks Inc",
     "Industry": "Software - Infrastructure",
     "Metric": "EPS",
-    "EPS (ttm)": 3.76,
-    "Avg. 5Y Price Change": 0.65,
-    "Last Close": 404.58,
-    "Fair Value": 201.46070378873281,
-    "Over/UnderValued %": 100.82328334575546
+    "EPS (ttm)": 0.61,
+    "Avg. 5Y Price Change": 0.73,
+    "Last Close": 461.91,
+    "Fair Value": 32.68378439125719,
+    "Over/UnderValued %": 1313.2696338663875
   },
   {
     "Ticker": "TXN",
     "Company ": "Texas Instruments Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 7.71,
-    "Avg. 5Y Price Change": 0.12,
-    "Last Close": 284.85,
-    "Fair Value": 47.9241532660459,
-    "Over/UnderValued %": 494.37669856926885
+    "EPS (ttm)": 7.72,
+    "Avg. 5Y Price Change": 0.09,
+    "Last Close": 294.63,
+    "Fair Value": 50.897828210004256,
+    "Over/UnderValued %": 478.86556334851394
   },
   {
     "Ticker": "KLAC",
     "Company ": "KLA Corp",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 4.1,
-    "Avg. 5Y Price Change": 0.58,
-    "Last Close": 146.96,
-    "Fair Value": 64.99578348046876,
-    "Over/UnderValued %": 126.10697514579772
+    "EPS (ttm)": 4,
+    "Avg. 5Y Price Change": 0.53,
+    "Last Close": 154.29,
+    "Fair Value": 68.53413886046273,
+    "Over/UnderValued %": 125.1286768396381
   },
   {
     "Ticker": "LIN",
     "Company ": "Linde PLC",
     "Industry": "Chemicals - Specialty",
     "Metric": "EPS",
-    "EPS (ttm)": 16.83,
-    "Avg. 5Y Price Change": 0.12,
-    "Last Close": 523.16,
-    "Fair Value": 154.4402288553967,
-    "Over/UnderValued %": 238.74593677910033
+    "EPS (ttm)": 15.05,
+    "Avg. 5Y Price Change": 0.13,
+    "Last Close": 528.14,
+    "Fair Value": 138.10608700378617,
+    "Over/UnderValued %": 282.4161638766299
   },
   {
     "Ticker": "SPCX",
     "Company ": "Space Exploration Technologies Corp",
     "Industry": "Aerospace & Defense",
     "Metric": "P.Change",
-    "EPS (ttm)": -1.28,
+    "EPS (ttm)": -1.01,
     "Avg. 5Y Price Change": -0.03,
-    "Last Close": 139.87,
-    "Fair Value": 59.716458578871396,
+    "Last Close": 138.74,
+    "Fair Value": 59.234013464164,
     "Over/UnderValued %": 134.22353456420163
   },
   {
@@ -268,22 +268,22 @@
     "Company ": "Crowdstrike Holdings Inc",
     "Industry": "Software - Infrastructure",
     "Metric": "P.Change",
-    "EPS (ttm)": 1.03,
-    "Avg. 5Y Price Change": 0.51,
-    "Last Close": 239.25,
-    "Fair Value": 856.6578012386119,
-    "Over/UnderValued %": -72.07169541279181
+    "EPS (ttm)": 0.09,
+    "Avg. 5Y Price Change": 0.77,
+    "Last Close": 271.62,
+    "Fair Value": 2246.6640218360612,
+    "Over/UnderValued %": -87.91007478821771
   },
   {
     "Ticker": "AMGN",
     "Company ": "Amgen Inc",
     "Industry": "Drug Manufacturers - General",
     "Metric": "EPS",
-    "EPS (ttm)": 23.18,
-    "Avg. 5Y Price Change": 0.23,
-    "Last Close": 482.4,
-    "Fair Value": 222.14368682301085,
-    "Over/UnderValued %": 117.15674521254518
+    "EPS (ttm)": 17.24,
+    "Avg. 5Y Price Change": 0.28,
+    "Last Close": 477.52,
+    "Fair Value": 165.21816914705377,
+    "Over/UnderValued %": 189.0239024347131
   },
   {
     "Ticker": "TMUS",
@@ -291,142 +291,142 @@
     "Industry": "Telecommunications Services",
     "Metric": "EPS",
     "EPS (ttm)": 10.36,
-    "Avg. 5Y Price Change": 0.06,
-    "Last Close": 173.62,
+    "Avg. 5Y Price Change": 0.11,
+    "Last Close": 168.72,
     "Fair Value": 187.12836687541363,
-    "Over/UnderValued %": -7.218770248984874
+    "Over/UnderValued %": -9.837293609081488
   },
   {
     "Ticker": "PEP",
     "Company ": "PepsiCo Inc",
     "Industry": "Beverages - Non-Alcoholic",
     "Metric": "EPS",
-    "EPS (ttm)": 8.36,
+    "EPS (ttm)": 7.96,
     "Avg. 5Y Price Change": -0.03,
-    "Last Close": 141.37,
-    "Fair Value": 71.86579948582607,
-    "Over/UnderValued %": 96.7138764355945
+    "Last Close": 139.51,
+    "Fair Value": 68.42724448650426,
+    "Over/UnderValued %": 103.88078030456889
   },
   {
     "Ticker": "SNDK",
     "Company ": "SanDisk Corp",
     "Industry": "Computer Hardware",
     "Metric": "EPS",
-    "EPS (ttm)": 70.08,
-    "Avg. 5Y Price Change": 5.77,
-    "Last Close": 90.07,
-    "Fair Value": 97.0863031891698,
-    "Over/UnderValued %": -7.22687233800503
+    "EPS (ttm)": 15.71,
+    "Avg. 5Y Price Change": 3.8,
+    "Last Close": 101.12,
+    "Fair Value": 23.50321700514137,
+    "Over/UnderValued %": 330.238975276788
   },
   {
     "Ticker": "STX",
     "Company ": "Seagate Technology Holdings PLC",
     "Industry": "Computer Hardware",
     "Metric": "EPS",
-    "EPS (ttm)": 12.41,
-    "Avg. 5Y Price Change": 1.07,
-    "Last Close": 577.38,
-    "Fair Value": 41.730200839370454,
-    "Over/UnderValued %": 1283.6022554084368
+    "EPS (ttm)": 19.11,
+    "Avg. 5Y Price Change": 0.9,
+    "Last Close": 581.69,
+    "Fair Value": 66.685070412044,
+    "Over/UnderValued %": 772.2941977953449
   },
   {
     "Ticker": "WDC",
     "Company ": "Western Digital Corp",
     "Industry": "Computer Hardware",
     "Metric": "EPS",
-    "EPS (ttm)": 13.05,
-    "Avg. 5Y Price Change": 1.41,
-    "Last Close": 323.2,
-    "Fair Value": 345.20074740516554,
-    "Over/UnderValued %": -6.373319748158901
+    "EPS (ttm)": 26.06,
+    "Avg. 5Y Price Change": 1.29,
+    "Last Close": 329.78,
+    "Fair Value": 689.3434082282463,
+    "Over/UnderValued %": -52.160273665689786
   },
   {
     "Ticker": "ADI",
     "Company ": "Analog Devices Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 9.86,
-    "Avg. 5Y Price Change": 0.26,
-    "Last Close": 351.77,
-    "Fair Value": 110.20338967671881,
-    "Over/UnderValued %": 219.2007079200702
+    "EPS (ttm)": 10.23,
+    "Avg. 5Y Price Change": 0.19,
+    "Last Close": 365.89,
+    "Fair Value": 123.06539981649532,
+    "Over/UnderValued %": 197.3134614161122
   },
   {
     "Ticker": "MRVL",
     "Company ": "Marvell Technology Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 3.3,
-    "Avg. 5Y Price Change": 0.3,
-    "Last Close": 153.92,
-    "Fair Value": 25.265774235091534,
-    "Over/UnderValued %": 509.203575429013
+    "EPS (ttm)": 1.58,
+    "Avg. 5Y Price Change": 0.17,
+    "Last Close": 161.45,
+    "Fair Value": 13.341392823556557,
+    "Over/UnderValued %": 1110.1435145132061
   },
   {
     "Ticker": "GILD",
     "Company ": "Gilead Sciences, Inc",
     "Industry": "Drug Manufacturers - General",
     "Metric": "P.Change",
-    "EPS (ttm)": -0.39,
-    "Avg. 5Y Price Change": 0.31,
-    "Last Close": 174.21,
-    "Fair Value": 334.1491473453525,
-    "Over/UnderValued %": -47.86459837350742
+    "EPS (ttm)": -3.16,
+    "Avg. 5Y Price Change": 0.3,
+    "Last Close": 171.8,
+    "Fair Value": 317.13977903290754,
+    "Over/UnderValued %": -45.82830305176777
   },
   {
     "Ticker": "QCOM",
     "Company ": "Qualcomm Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 10.53,
-    "Avg. 5Y Price Change": 0.03,
-    "Last Close": 166.6,
-    "Fair Value": 92.83504709189104,
-    "Over/UnderValued %": 79.45808745601657
+    "EPS (ttm)": 12.7,
+    "Avg. 5Y Price Change": -0.01,
+    "Last Close": 169.03,
+    "Fair Value": 118.83580450356442,
+    "Over/UnderValued %": 42.238276339459645
   },
   {
     "Ticker": "ASML",
     "Company ": "ASML Holding NV",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 40.07,
-    "Avg. 5Y Price Change": 0.17,
-    "Last Close": 1311.45,
-    "Fair Value": 608.5644482536375,
-    "Over/UnderValued %": 115.49895064744464
+    "EPS (ttm)": 35,
+    "Avg. 5Y Price Change": 0.14,
+    "Last Close": 1368.22,
+    "Fair Value": 574.3385775291248,
+    "Over/UnderValued %": 138.22533493853933
   },
   {
     "Ticker": "BKNG",
     "Company ": "Booking Holdings Inc",
     "Industry": "Travel Services",
     "Metric": "P.Change",
-    "EPS (ttm)": 10.29,
-    "Avg. 5Y Price Change": 0.12,
-    "Last Close": 151.4,
-    "Fair Value": 121.69890756443448,
-    "Over/UnderValued %": 24.40538952236695
+    "EPS (ttm)": 9.25,
+    "Avg. 5Y Price Change": 0.16,
+    "Last Close": 147.92,
+    "Fair Value": 147.92,
+    "Over/UnderValued %": 0
   },
   {
     "Ticker": "SHOP",
     "Company ": "Shopify Inc.",
     "Industry": "Software - Application",
     "Metric": "P.Change",
-    "EPS (ttm)": 1.73,
-    "Avg. 5Y Price Change": 0.01,
-    "Last Close": 142.56,
-    "Fair Value": 36.00363504461019,
-    "Over/UnderValued %": 295.96001854635364
+    "EPS (ttm)": 1.65,
+    "Avg. 5Y Price Change": 0,
+    "Last Close": 140.92,
+    "Fair Value": 36.52718096449657,
+    "Over/UnderValued %": 285.79489651000006
   },
   {
     "Ticker": "ISRG",
     "Company ": "Intuitive Surgical Inc",
     "Industry": "Medical - Instruments & Supplies",
     "Metric": "EPS",
-    "EPS (ttm)": 9.62,
-    "Avg. 5Y Price Change": 0.04,
-    "Last Close": 420.49,
-    "Fair Value": 90.27498813269327,
-    "Over/UnderValued %": 365.7879316272307
+    "EPS (ttm)": 8.27,
+    "Avg. 5Y Price Change": 0.06,
+    "Last Close": 419,
+    "Fair Value": 82.82510716724553,
+    "Over/UnderValued %": 405.8852494496983
   },
   {
     "Ticker": "APP",
@@ -434,109 +434,109 @@
     "Industry": "Software - Application",
     "Metric": "EPS",
     "EPS (ttm)": 14.86,
-    "Avg. 5Y Price Change": 0.27,
-    "Last Close": 422.37,
-    "Fair Value": 345.7793355027626,
-    "Over/UnderValued %": 22.15015665579747
+    "Avg. 5Y Price Change": 0.7,
+    "Last Close": 400.83,
+    "Fair Value": 388.35627160211754,
+    "Over/UnderValued %": 3.211929176893058
   },
   {
     "Ticker": "FTNT",
     "Company ": "Fortinet Inc",
     "Industry": "Software - Infrastructure",
     "Metric": "EPS",
-    "EPS (ttm)": 3.01,
-    "Avg. 5Y Price Change": 0.18,
-    "Last Close": 147.84,
-    "Fair Value": 64.49417574964359,
-    "Over/UnderValued %": 129.2300014405828
+    "EPS (ttm)": 3.08,
+    "Avg. 5Y Price Change": 0.29,
+    "Last Close": 164.58,
+    "Fair Value": 73.01882948127536,
+    "Over/UnderValued %": 125.39391711586423
   },
   {
     "Ticker": "VRTX",
     "Company ": "Vertex Pharmaceuticals Inc",
     "Industry": "Biotechnology",
     "Metric": "EPS",
-    "EPS (ttm)": 19.03,
-    "Avg. 5Y Price Change": 0.39,
-    "Last Close": 539.87,
-    "Fair Value": 3587.499071136973,
-    "Over/UnderValued %": -84.95135498867458
+    "EPS (ttm)": 15.54,
+    "Avg. 5Y Price Change": 0.33,
+    "Last Close": 532.75,
+    "Fair Value": 2929.570970334659,
+    "Over/UnderValued %": -81.8147433397341
   },
   {
     "Ticker": "SBUX",
     "Company ": "Starbucks Corp",
     "Industry": "Restaurants",
     "Metric": "EPS",
-    "EPS (ttm)": 2.08,
-    "Avg. 5Y Price Change": -0.01,
-    "Last Close": 110.01,
-    "Fair Value": 36.78222400482949,
-    "Over/UnderValued %": 199.08468826016542
+    "EPS (ttm)": 2.21,
+    "Avg. 5Y Price Change": 0,
+    "Last Close": 109.4,
+    "Fair Value": 39.08111300513133,
+    "Over/UnderValued %": 179.9306150406613
   },
   {
     "Ticker": "ADP",
     "Company ": "Automatic Data Processing Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 11.12,
-    "Avg. 5Y Price Change": 0.06,
-    "Last Close": 317.16,
-    "Fair Value": 113.70833756585941,
-    "Over/UnderValued %": 178.92413765727798
+    "EPS (ttm)": 11.29,
+    "Avg. 5Y Price Change": 0.08,
+    "Last Close": 315.21,
+    "Fair Value": 115.44668445310725,
+    "Over/UnderValued %": 173.0351256887188
   },
   {
     "Ticker": "ADBE",
     "Company ": "Adobe Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 22.83,
-    "Avg. 5Y Price Change": -0.12,
-    "Last Close": 222.81,
-    "Fair Value": 210.00802849375006,
-    "Over/UnderValued %": 6.095943854180286
+    "EPS (ttm)": 17.92,
+    "Avg. 5Y Price Change": -0.13,
+    "Last Close": 217.81,
+    "Fair Value": 188.34723153255155,
+    "Over/UnderValued %": 15.642793487175034
   },
   {
     "Ticker": "ARM",
     "Company ": "Arm Holdings PLC - ADR",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 2,
-    "Avg. 5Y Price Change": 0.45,
-    "Last Close": 173.82,
-    "Fair Value": 6.543180181488657,
-    "Over/UnderValued %": 2556.5063956477156
+    "EPS (ttm)": 0.87,
+    "Avg. 5Y Price Change": 0.37,
+    "Last Close": 179.63,
+    "Fair Value": 3.0061073012081616,
+    "Over/UnderValued %": 5875.501936601075
   },
   {
     "Ticker": "CEG",
     "Company ": "Constellation Energy Corp",
     "Industry": "Independent Power Producers",
     "Metric": "EPS",
-    "EPS (ttm)": 10.63,
-    "Avg. 5Y Price Change": 1.03,
-    "Last Close": 261.14,
-    "Fair Value": 74.59852177767021,
-    "Over/UnderValued %": 250.0605558623385
+    "EPS (ttm)": 12.48,
+    "Avg. 5Y Price Change": 1.04,
+    "Last Close": 263.5,
+    "Fair Value": 93.59559938327287,
+    "Over/UnderValued %": 181.53033020384925
   },
   {
     "Ticker": "MELI",
     "Company ": "MercadoLibre Inc",
     "Industry": "Specialty Retail",
     "Metric": "EPS",
-    "EPS (ttm)": 37.29,
-    "Avg. 5Y Price Change": 0.02,
-    "Last Close": 1524.04,
-    "Fair Value": 3181.206658463732,
-    "Over/UnderValued %": -52.092392490590676
+    "EPS (ttm)": 37.28,
+    "Avg. 5Y Price Change": 0.09,
+    "Last Close": 1496.49,
+    "Fair Value": 3500.912310224513,
+    "Over/UnderValued %": -57.254284957967705
   },
   {
     "Ticker": "CDNS",
     "Company ": "Cadence Design Systems Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 7.53,
-    "Avg. 5Y Price Change": 0.18,
-    "Last Close": 307.1,
-    "Fair Value": 90.58479575935579,
-    "Over/UnderValued %": 239.0193656955749
+    "EPS (ttm)": 5.03,
+    "Avg. 5Y Price Change": 0.15,
+    "Last Close": 306.2,
+    "Fair Value": 65.43748152331776,
+    "Over/UnderValued %": 367.92754377457175
   },
   {
     "Ticker": "CSX",
@@ -545,64 +545,64 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.93,
     "Avg. 5Y Price Change": 0.09,
-    "Last Close": 52.58,
-    "Fair Value": 13.26078776963009,
-    "Over/UnderValued %": 296.50736376626827
+    "Last Close": 52.68,
+    "Fair Value": 14.166192399832862,
+    "Over/UnderValued %": 271.87127290902487
   },
   {
     "Ticker": "MNST",
     "Company ": "Monster Beverage Corp",
     "Industry": "Beverages - Non-Alcoholic",
     "Metric": "EPS",
-    "EPS (ttm)": 1.12,
-    "Avg. 5Y Price Change": 0.24,
-    "Last Close": 43.67,
-    "Fair Value": 15.179402484431115,
-    "Over/UnderValued %": 187.69248357957773
+    "EPS (ttm)": 1.11,
+    "Avg. 5Y Price Change": 0.22,
+    "Last Close": 43.76,
+    "Fair Value": 15.043872105105837,
+    "Over/UnderValued %": 190.88255798949533
   },
   {
     "Ticker": "MAR",
     "Company ": "Marriott International Inc",
     "Industry": "Travel Lodging",
     "Metric": "EPS",
-    "EPS (ttm)": 10.96,
-    "Avg. 5Y Price Change": 0.31,
-    "Last Close": 427.16,
-    "Fair Value": 121.32062616089911,
-    "Over/UnderValued %": 252.0918194351284
+    "EPS (ttm)": 10.02,
+    "Avg. 5Y Price Change": 0.37,
+    "Last Close": 424.05,
+    "Fair Value": 119.80158585982984,
+    "Over/UnderValued %": 253.96025599873667
   },
   {
     "Ticker": "DDOG",
     "Company ": "Datadog Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 2.39,
-    "Avg. 5Y Price Change": 0.07,
-    "Last Close": 188,
-    "Fair Value": 88.63114198796009,
-    "Over/UnderValued %": 112.1150599927263
+    "EPS (ttm)": 0.72,
+    "Avg. 5Y Price Change": 0.03,
+    "Last Close": 190.53,
+    "Fair Value": 28.994457596818968,
+    "Over/UnderValued %": 557.1255881017183
   },
   {
     "Ticker": "CMCSA",
     "Company ": "Comcast Corp",
     "Industry": "Telecommunications Services",
     "Metric": "EPS",
-    "EPS (ttm)": 4,
-    "Avg. 5Y Price Change": -0.11,
-    "Last Close": 25.29,
-    "Fair Value": 35.9165920446085,
-    "Over/UnderValued %": -29.586860667098502
+    "EPS (ttm)": 3.16,
+    "Avg. 5Y Price Change": -0.1,
+    "Last Close": 24.91,
+    "Fair Value": 28.374107715240704,
+    "Over/UnderValued %": -12.208693045103281
   },
   {
     "Ticker": "INTU",
     "Company ": "Intuit Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 23.04,
-    "Avg. 5Y Price Change": -0.09,
-    "Last Close": 276.53,
-    "Fair Value": 398.87080785138176,
-    "Over/UnderValued %": -30.671787817815353
+    "EPS (ttm)": 17.49,
+    "Avg. 5Y Price Change": -0.11,
+    "Last Close": 272.51,
+    "Fair Value": 302.7886471059317,
+    "Over/UnderValued %": -9.99992813315046
   },
   {
     "Ticker": "DASH",
@@ -610,76 +610,76 @@
     "Industry": "Internet Content & Information",
     "Metric": "EPS",
     "EPS (ttm)": 2.42,
-    "Avg. 5Y Price Change": -0.02,
-    "Last Close": 175.69,
-    "Fair Value": 234.66599038957452,
-    "Over/UnderValued %": -25.131886513110434
+    "Avg. 5Y Price Change": 0.02,
+    "Last Close": 174.53,
+    "Fair Value": 253.30976517317504,
+    "Over/UnderValued %": -31.100169043746618
   },
   {
     "Ticker": "CTAS",
     "Company ": "Cintas Corp",
     "Industry": "Specialty Business Services",
     "Metric": "EPS",
-    "EPS (ttm)": 4.94,
-    "Avg. 5Y Price Change": 0.21,
-    "Last Close": 223.65,
-    "Fair Value": 55.05218915272819,
-    "Over/UnderValued %": 306.25087474639815
+    "EPS (ttm)": 5.07,
+    "Avg. 5Y Price Change": 0.22,
+    "Last Close": 218.39,
+    "Fair Value": 56.50093097253682,
+    "Over/UnderValued %": 286.5246045346614
   },
   {
     "Ticker": "ROST",
     "Company ": "Ross Stores Inc",
     "Industry": "Apparel - Retail",
     "Metric": "EPS",
-    "EPS (ttm)": 8.26,
-    "Avg. 5Y Price Change": 0.19,
-    "Last Close": 207.62,
-    "Fair Value": 90.09679607962437,
-    "Over/UnderValued %": 130.44104677874756
+    "EPS (ttm)": 8.59,
+    "Avg. 5Y Price Change": 0.18,
+    "Last Close": 206.81,
+    "Fair Value": 93.69630488183694,
+    "Over/UnderValued %": 120.723752404979
   },
   {
     "Ticker": "MDLZ",
     "Company ": "MONDELEZ INTERNATIONAL INC Common Stock",
     "Industry": "Food Confectioners",
     "Metric": "EPS",
-    "EPS (ttm)": 2.85,
-    "Avg. 5Y Price Change": 0.01,
-    "Last Close": 66.96,
-    "Fair Value": 21.961515535971515,
-    "Over/UnderValued %": 204.8969907851939
+    "EPS (ttm)": 3.17,
+    "Avg. 5Y Price Change": 0.02,
+    "Last Close": 66.46,
+    "Fair Value": 24.427369911940247,
+    "Over/UnderValued %": 172.07186135709986
   },
   {
     "Ticker": "HON",
     "Company ": "Honeywell International Inc",
     "Industry": "Conglomerates",
     "Metric": "EPS",
-    "EPS (ttm)": 15.49,
-    "Avg. 5Y Price Change": 0,
-    "Last Close": 236.28,
-    "Fair Value": 104.601542669441,
-    "Over/UnderValued %": 125.88576991324665
+    "EPS (ttm)": 22.11,
+    "Avg. 5Y Price Change": 0.03,
+    "Last Close": 237.32,
+    "Fair Value": 149.3053652951156,
+    "Over/UnderValued %": 58.949411851955546
   },
   {
     "Ticker": "REGN",
     "Company ": "Regeneron Pharmaceuticals Inc",
     "Industry": "Biotechnology",
     "Metric": "EPS",
-    "EPS (ttm)": 45.63,
-    "Avg. 5Y Price Change": 0.09,
-    "Last Close": 998.61,
-    "Fair Value": 954.7926591680432,
-    "Over/UnderValued %": 4.589199593358528
+    "EPS (ttm)": 45.29,
+    "Avg. 5Y Price Change": 0.11,
+    "Last Close": 1001.37,
+    "Fair Value": 947.6782716134269,
+    "Over/UnderValued %": 5.665607199705303
   },
   {
     "Ticker": "SNPS",
     "Company ": "Synopsys Inc",
     "Industry": "Software - Infrastructure",
     "Metric": "EPS",
-    "EPS (ttm)": 13.41,
-    "Avg. 5Y Price Change": 0.08,
-    "Last Close": 427.35,
-    "Fair Value": 162.61332996450943,
-    "Over/UnderValued %": 162.80133374875828
+    "EPS (ttm)": 5.66,
+    "Avg. 5Y Price Change": 0.05,
+    "Last Close": 425.95,
+    "Fair Value": 80.07234603683504,
+    "Over/UnderValued %": 431.95643824904744
   },
   {
     "Ticker": "ORLY",
@@ -687,21 +687,21 @@
     "Industry": "Specialty Retail",
     "Metric": "EPS",
     "EPS (ttm)": 3.26,
-    "Avg. 5Y Price Change": 0.24,
-    "Last Close": 93.08,
+    "Avg. 5Y Price Change": 0.22,
+    "Last Close": 90.85,
     "Fair Value": 35.55878392488806,
-    "Over/UnderValued %": 161.7637324060795
+    "Over/UnderValued %": 155.49242682737776
   },
   {
     "Ticker": "AEP",
     "Company ": "American Electric Power Company Inc",
     "Industry": "Regulated Electric",
     "Metric": "EPS",
-    "EPS (ttm)": 6.42,
-    "Avg. 5Y Price Change": 0.11,
-    "Last Close": 130.29,
-    "Fair Value": 65.64815891841883,
-    "Over/UnderValued %": 98.4671042517914
+    "EPS (ttm)": 6.13,
+    "Avg. 5Y Price Change": 0.12,
+    "Last Close": 130.3,
+    "Fair Value": 62.68274364017249,
+    "Over/UnderValued %": 107.8722028314226
   },
   {
     "Ticker": "PCAR",
@@ -709,109 +709,109 @@
     "Industry": "Industrial - Machinery",
     "Metric": "EPS",
     "EPS (ttm)": 5.25,
-    "Avg. 5Y Price Change": 0.14,
-    "Last Close": 109.18,
+    "Avg. 5Y Price Change": 0.18,
+    "Last Close": 113.11,
     "Fair Value": 56.04742328058033,
-    "Over/UnderValued %": 94.79932102039984
+    "Over/UnderValued %": 101.81124015952948
   },
   {
     "Ticker": "MPWR",
     "Company ": "Monolithic Power Systems Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 18.83,
-    "Avg. 5Y Price Change": 0.26,
-    "Last Close": 1371.6,
-    "Fair Value": 303.1623392603277,
-    "Over/UnderValued %": 352.4308670221062
+    "EPS (ttm)": 18.15,
+    "Avg. 5Y Price Change": 0.3,
+    "Last Close": 1458.09,
+    "Fair Value": 313.01453998446993,
+    "Over/UnderValued %": 365.82181136772186
   },
   {
     "Ticker": "MRNA",
     "Company ": "Moderna Inc",
     "Industry": "Biotechnology",
     "Metric": "P.Change",
-    "EPS (ttm)": -8.15,
-    "Avg. 5Y Price Change": -0.07,
-    "Last Close": 252.67,
-    "Fair Value": 87.39351785125484,
-    "Over/UnderValued %": 189.11755266568892
+    "EPS (ttm)": -7.1,
+    "Avg. 5Y Price Change": -0.04,
+    "Last Close": 245.96,
+    "Fair Value": 99.70833124422165,
+    "Over/UnderValued %": 146.6794869904655
   },
   {
     "Ticker": "ABNB",
     "Company ": "Airbnb Inc",
     "Industry": "Travel Services",
     "Metric": "EPS",
-    "EPS (ttm)": 4.4,
-    "Avg. 5Y Price Change": 0,
-    "Last Close": 184.32,
-    "Fair Value": 141.26323551914982,
-    "Over/UnderValued %": 30.479809076023436
+    "EPS (ttm)": 5.34,
+    "Avg. 5Y Price Change": 0.02,
+    "Last Close": 182.18,
+    "Fair Value": 188.30195948259822,
+    "Over/UnderValued %": -3.251139552354987
   },
   {
     "Ticker": "LITE",
     "Company ": "Lumentum Holdings Inc",
     "Industry": "Communication Equipment",
-    "Metric": "EPS",
-    "EPS (ttm)": 11.84,
-    "Avg. 5Y Price Change": 1.38,
-    "Last Close": 587.32,
-    "Fair Value": 79.26569649050786,
-    "Over/UnderValued %": 640.9510368338618
+    "Metric": "P.Change",
+    "EPS (ttm)": -89.47,
+    "Avg. 5Y Price Change": 1.17,
+    "Last Close": 612.64,
+    "Fair Value": 11365.202198342671,
+    "Over/UnderValued %": -94.60951077413003
   },
   {
     "Ticker": "BKR",
     "Company ": "Baker Hughes Co",
     "Industry": "Oil & Gas Equipment & Services",
     "Metric": "EPS",
-    "EPS (ttm)": 2.67,
-    "Avg. 5Y Price Change": 0.22,
-    "Last Close": 49.2,
-    "Fair Value": 13.858504381830112,
-    "Over/UnderValued %": 255.01666445699675
+    "EPS (ttm)": 2.91,
+    "Avg. 5Y Price Change": 0.21,
+    "Last Close": 49.41,
+    "Fair Value": 16.101470156156285,
+    "Over/UnderValued %": 206.86638872605326
   },
   {
     "Ticker": "PDD",
     "Company ": "PDD Holdings Inc - ADR",
     "Industry": "Specialty Retail",
     "Metric": "EPS",
-    "EPS (ttm)": 9.72,
-    "Avg. 5Y Price Change": -0.02,
-    "Last Close": 86.88,
-    "Fair Value": 1950.7410850909118,
-    "Over/UnderValued %": -95.54630798192518
+    "EPS (ttm)": 63.36,
+    "Avg. 5Y Price Change": 0.12,
+    "Last Close": 85.33,
+    "Fair Value": 12715.941888000018,
+    "Over/UnderValued %": -99.32895257974931
   },
   {
     "Ticker": "TER",
     "Company ": "Teradyne Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 9.12,
-    "Avg. 5Y Price Change": 0.17,
-    "Last Close": 241,
-    "Fair Value": 56.89439757163548,
-    "Over/UnderValued %": 323.5917951263268
+    "EPS (ttm)": 8.71,
+    "Avg. 5Y Price Change": 0.12,
+    "Last Close": 254.92,
+    "Fair Value": 57.191818000067286,
+    "Over/UnderValued %": 345.7280934830575
   },
   {
     "Ticker": "NXPI",
     "Company ": "NXP Semiconductors NV",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 13.12,
-    "Avg. 5Y Price Change": 0.04,
-    "Last Close": 263.51,
-    "Fair Value": 67.01567507394704,
-    "Over/UnderValued %": 293.20651431062277
+    "EPS (ttm)": 12.72,
+    "Avg. 5Y Price Change": 0.03,
+    "Last Close": 286.82,
+    "Fair Value": 68.08407495849882,
+    "Over/UnderValued %": 321.2732568883889
   },
   {
     "Ticker": "FANG",
     "Company ": "Diamondback Energy Inc",
     "Industry": "Oil & Gas Exploration & Production",
     "Metric": "EPS",
-    "EPS (ttm)": 15.53,
-    "Avg. 5Y Price Change": 0.16,
-    "Last Close": 187.77,
-    "Fair Value": 292.61894189083836,
-    "Over/UnderValued %": -35.831221729300175
+    "EPS (ttm)": 7.31,
+    "Avg. 5Y Price Change": 0.15,
+    "Last Close": 181.5,
+    "Fair Value": 137.7362823710256,
+    "Over/UnderValued %": 31.773558045574646
   },
   {
     "Ticker": "FAST",
@@ -819,131 +819,131 @@
     "Industry": "Industrial - Distribution",
     "Metric": "EPS",
     "EPS (ttm)": 1.24,
-    "Avg. 5Y Price Change": 0.17,
-    "Last Close": 53.26,
+    "Avg. 5Y Price Change": 0.15,
+    "Last Close": 53.61,
     "Fair Value": 12.143523756711598,
-    "Over/UnderValued %": 338.5876872893978
+    "Over/UnderValued %": 341.4698820049684
   },
   {
     "Ticker": "ALAB",
     "Company ": "Astera Labs Inc",
     "Industry": "Semiconductors",
     "Metric": "P.Change",
-    "EPS (ttm)": 2.48,
-    "Avg. 5Y Price Change": 0.54,
-    "Last Close": 207.54,
-    "Fair Value": 280.45643252771004,
-    "Over/UnderValued %": -25.9992013271101
+    "EPS (ttm)": 2.52,
+    "Avg. 5Y Price Change": 0.47,
+    "Last Close": 217.5,
+    "Fair Value": 258.5855265833056,
+    "Over/UnderValued %": -15.888563882971042
   },
   {
     "Ticker": "PYPL",
     "Company ": "PayPal Holdings Inc",
     "Industry": "Financial - Credit Services",
     "Metric": "EPS",
-    "EPS (ttm)": 5.31,
-    "Avg. 5Y Price Change": -0.15,
-    "Last Close": 58.99,
-    "Fair Value": 47.71970100276265,
-    "Over/UnderValued %": 23.617706650309643
+    "EPS (ttm)": 5.24,
+    "Avg. 5Y Price Change": -0.14,
+    "Last Close": 58.03,
+    "Fair Value": 47.0906277315398,
+    "Over/UnderValued %": 23.230466008702955
   },
   {
     "Ticker": "ADSK",
     "Company ": "Autodesk Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 11.13,
-    "Avg. 5Y Price Change": -0.03,
-    "Last Close": 246.87,
-    "Fair Value": 2201.365987655292,
-    "Over/UnderValued %": -88.78559942397652
+    "EPS (ttm)": 8.81,
+    "Avg. 5Y Price Change": -0.01,
+    "Last Close": 237.1,
+    "Fair Value": 2139.874778973024,
+    "Over/UnderValued %": -88.91991240189346
   },
   {
     "Ticker": "XEL",
     "Company ": "Xcel Energy Inc",
     "Industry": "Regulated Electric",
     "Metric": "EPS",
-    "EPS (ttm)": 4.32,
+    "EPS (ttm)": 4.29,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 82.02,
-    "Fair Value": 39.642411684807726,
-    "Over/UnderValued %": 106.89962218275623
+    "Last Close": 82.41,
+    "Fair Value": 39.36711715921878,
+    "Over/UnderValued %": 109.33714721018548
   },
   {
     "Ticker": "CCEP",
     "Company ": "Coca-Cola Europacific Partners PLC",
     "Industry": "Beverages - Non-Alcoholic",
     "Metric": "EPS",
-    "EPS (ttm)": 4.96,
-    "Avg. 5Y Price Change": 0.23,
-    "Last Close": 118.45,
-    "Fair Value": 55.27507250962182,
-    "Over/UnderValued %": 114.29189437857583
+    "EPS (ttm)": 4.44,
+    "Avg. 5Y Price Change": 0.25,
+    "Last Close": 121,
+    "Fair Value": 49.48010523038728,
+    "Over/UnderValued %": 144.54272972259184
   },
   {
     "Ticker": "FER",
     "Company ": "Ferrovial NV",
     "Industry": "Engineering & Construction",
     "Metric": "EPS",
-    "EPS (ttm)": 3.22,
-    "Avg. 5Y Price Change": 0.17,
-    "Last Close": 62.72,
-    "Fair Value": 33.643787676840276,
-    "Over/UnderValued %": 86.42371840663832
+    "EPS (ttm)": 0.86,
+    "Avg. 5Y Price Change": 0.26,
+    "Last Close": 62.33,
+    "Fair Value": 8.985607888845543,
+    "Over/UnderValued %": 593.6648112296837
   },
   {
     "Ticker": "NBIS",
     "Company ": "Nebius Group NV",
     "Industry": "Software - Infrastructure",
-    "Metric": "P.Change",
-    "EPS (ttm)": -1.99,
-    "Avg. 5Y Price Change": 1.21,
-    "Last Close": 102.32,
-    "Fair Value": 2167.7823185576744,
-    "Over/UnderValued %": -95.27996888229634
+    "Metric": "EPS",
+    "EPS (ttm)": 0.13,
+    "Avg. 5Y Price Change": 0.82,
+    "Last Close": 114.85,
+    "Fair Value": 3.0271928823045258,
+    "Over/UnderValued %": 3693.9439099291085
   },
   {
     "Ticker": "EXC",
     "Company ": "Exelon Corp",
     "Industry": "Regulated Electric",
     "Metric": "EPS",
-    "EPS (ttm)": 2.75,
-    "Avg. 5Y Price Change": 0.04,
-    "Last Close": 46.12,
-    "Fair Value": 17.768082191837586,
-    "Over/UnderValued %": 159.56656155714373
+    "EPS (ttm)": 2.58,
+    "Avg. 5Y Price Change": 0.05,
+    "Last Close": 46.26,
+    "Fair Value": 16.669691656342174,
+    "Over/UnderValued %": 177.50963217366925
   },
   {
     "Ticker": "AXON",
     "Company ": "Axon Enterprise Inc",
     "Industry": "Aerospace & Defense",
     "Metric": "EPS",
-    "EPS (ttm)": 6.81,
-    "Avg. 5Y Price Change": 0.26,
-    "Last Close": 354.95,
-    "Fair Value": 131.08656940840052,
-    "Over/UnderValued %": 170.77526065553857
+    "EPS (ttm)": 3.12,
+    "Avg. 5Y Price Change": 0.27,
+    "Last Close": 360.56,
+    "Fair Value": 65.05487099622206,
+    "Over/UnderValued %": 454.2398201372789
   },
   {
     "Ticker": "TTWO",
     "Company ": "TAKE-TWO INTERACTIVE SOFTWARE, INC Common Stock",
     "Industry": "Electronic Gaming & Multimedia",
-    "Metric": "EPS",
-    "EPS (ttm)": 4.1,
-    "Avg. 5Y Price Change": 0.01,
-    "Last Close": 240.29,
-    "Fair Value": 5.517378726515115,
-    "Over/UnderValued %": 4255.147832162174
+    "Metric": "P.Change",
+    "EPS (ttm)": -1.29,
+    "Avg. 5Y Price Change": 0.09,
+    "Last Close": 229.2,
+    "Fair Value": 175.3306735644537,
+    "Over/UnderValued %": 30.724416521301556
   },
   {
     "Ticker": "IDXX",
     "Company ": "IDEXX Laboratories Inc",
     "Industry": "Medical - Diagnostics & Research",
     "Metric": "EPS",
-    "EPS (ttm)": 14.22,
-    "Avg. 5Y Price Change": 0.01,
-    "Last Close": 720.92,
-    "Fair Value": 160.30335637047392,
-    "Over/UnderValued %": 349.7223366514523
+    "EPS (ttm)": 14.83,
+    "Avg. 5Y Price Change": 0.05,
+    "Last Close": 712.05,
+    "Fair Value": 178.83235294117648,
+    "Over/UnderValued %": 298.16620890416584
   },
   {
     "Ticker": "ODFL",
@@ -951,87 +951,87 @@
     "Industry": "Trucking",
     "Metric": "EPS",
     "EPS (ttm)": 5.56,
-    "Avg. 5Y Price Change": 0,
-    "Last Close": 184.07,
-    "Fair Value": 47.15753563896979,
-    "Over/UnderValued %": 290.32998121277825
+    "Avg. 5Y Price Change": 0.01,
+    "Last Close": 185.43,
+    "Fair Value": 50.5555944010743,
+    "Over/UnderValued %": 266.784333557474
   },
   {
     "Ticker": "PAYX",
     "Company ": "Paychex Inc",
     "Industry": "Staffing & Employment Services",
     "Metric": "EPS",
-    "EPS (ttm)": 5.51,
+    "EPS (ttm)": 5.03,
     "Avg. 5Y Price Change": -0.01,
-    "Last Close": 116.02,
-    "Fair Value": 53.960335402807175,
-    "Over/UnderValued %": 115.00978289687262
+    "Last Close": 115.3,
+    "Fair Value": 49.2596165292414,
+    "Over/UnderValued %": 134.0659715277236
   },
   {
     "Ticker": "KDP",
     "Company ": "Keurig Dr Pepper Inc",
     "Industry": "Beverages - Non-Alcoholic",
     "Metric": "EPS",
-    "EPS (ttm)": 2.1,
+    "EPS (ttm)": 1.09,
     "Avg. 5Y Price Change": 0,
-    "Last Close": 35.12,
-    "Fair Value": 18.052413746439566,
-    "Over/UnderValued %": 94.54462152977538
+    "Last Close": 34.99,
+    "Fair Value": 9.370062373151963,
+    "Over/UnderValued %": 273.42334134569734
   },
   {
     "Ticker": "MCHP",
     "Company ": "Microchip Technology Inc",
     "Industry": "Semiconductors",
     "Metric": "EPS",
-    "EPS (ttm)": 1.63,
-    "Avg. 5Y Price Change": -0.01,
-    "Last Close": 61.83,
-    "Fair Value": 7.628194548318234,
-    "Over/UnderValued %": 710.5456619958845
+    "EPS (ttm)": 1.32,
+    "Avg. 5Y Price Change": -0.05,
+    "Last Close": 66.83,
+    "Fair Value": 6.1774336219509625,
+    "Over/UnderValued %": 981.8408434616849
   },
   {
     "Ticker": "RKLB",
     "Company ": "Rocket Lab Corp",
     "Industry": "Aerospace & Defense",
     "Metric": "P.Change",
-    "EPS (ttm)": -0.2,
-    "Avg. 5Y Price Change": 0.5,
-    "Last Close": 58.56,
-    "Fair Value": 110.96543175764195,
-    "Over/UnderValued %": -47.22680831999998
+    "EPS (ttm)": -0.36,
+    "Avg. 5Y Price Change": 0.7,
+    "Last Close": 60.13,
+    "Fair Value": 229.94239430853796,
+    "Over/UnderValued %": -73.84997221551184
   },
   {
     "Ticker": "ROP",
     "Company ": "Roper Technologies Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 20.38,
-    "Avg. 5Y Price Change": 0,
-    "Last Close": 488.5,
-    "Fair Value": 217.57075932537657,
-    "Over/UnderValued %": 124.52465649092548
+    "EPS (ttm)": 25.34,
+    "Avg. 5Y Price Change": 0.01,
+    "Last Close": 485.5,
+    "Fair Value": 270.5222297009344,
+    "Over/UnderValued %": 79.46769126394015
   },
   {
     "Ticker": "TRI",
     "Company ": "Thomson Reuters Corp",
     "Industry": "Specialty Business Services",
     "Metric": "EPS",
-    "EPS (ttm)": 4.06,
-    "Avg. 5Y Price Change": 0,
-    "Last Close": 109.94,
-    "Fair Value": 78.12728239229713,
-    "Over/UnderValued %": 40.71908894509224
+    "EPS (ttm)": 3.58,
+    "Avg. 5Y Price Change": -0.02,
+    "Last Close": 107.47,
+    "Fair Value": 68.89055935084329,
+    "Over/UnderValued %": 56.0010558960347
   },
   {
     "Ticker": "CRWV",
     "Company ": "CoreWeave Inc",
     "Industry": "Software - Infrastructure",
     "Metric": "P.Change",
-    "EPS (ttm)": -2.02,
-    "Avg. 5Y Price Change": 0.05,
-    "Last Close": 52.11,
-    "Fair Value": 3.3305091304239536,
-    "Over/UnderValued %": 1464.6256460905336
+    "EPS (ttm)": -4.7,
+    "Avg. 5Y Price Change": 0.06,
+    "Last Close": 54.62,
+    "Fair Value": 3.977552010815433,
+    "Over/UnderValued %": 1273.2064307765625
   },
   {
     "Ticker": "DXCM",
@@ -1039,54 +1039,54 @@
     "Industry": "Medical - Devices",
     "Metric": "EPS",
     "EPS (ttm)": 2.55,
-    "Avg. 5Y Price Change": -0.09,
-    "Last Close": 85.09,
-    "Fair Value": 42.86477021723985,
-    "Over/UnderValued %": 98.50800451923925
+    "Avg. 5Y Price Change": -0.07,
+    "Last Close": 71.54,
+    "Fair Value": 46.360480147780684,
+    "Over/UnderValued %": 54.3124656430563
   },
   {
     "Ticker": "WDAY",
     "Company ": "Workday Inc",
     "Industry": "Software - Application",
     "Metric": "EPS",
-    "EPS (ttm)": 9.66,
-    "Avg. 5Y Price Change": -0.06,
-    "Last Close": 176.15,
-    "Fair Value": 176.60505609272036,
-    "Over/UnderValued %": -0.25766877958547374
+    "EPS (ttm)": 4.95,
+    "Avg. 5Y Price Change": -0.07,
+    "Last Close": 170.55,
+    "Fair Value": 99.33748820021549,
+    "Over/UnderValued %": 71.68744961243145
   },
   {
     "Ticker": "GEHC",
     "Company ": "GE HealthCare Technologies Inc",
     "Industry": "Medical - Healthcare Information Services",
     "Metric": "EPS",
-    "EPS (ttm)": 4.9,
-    "Avg. 5Y Price Change": 0.07,
-    "Last Close": 83.32,
-    "Fair Value": 37.75839513202121,
-    "Over/UnderValued %": 120.6661583700098
+    "EPS (ttm)": 4.74,
+    "Avg. 5Y Price Change": 0.08,
+    "Last Close": 82.72,
+    "Fair Value": 36.52546794403684,
+    "Over/UnderValued %": 126.47211563926012
   },
   {
     "Ticker": "MSTR",
     "Company ": "Strategy Inc Class A",
     "Industry": "Software - Application",
     "Metric": "P.Change",
-    "EPS (ttm)": -97.21,
-    "Avg. 5Y Price Change": 0.12,
-    "Last Close": 83.97,
-    "Fair Value": 24.747656492785584,
-    "Over/UnderValued %": 239.3048550858901
+    "EPS (ttm)": -60.5,
+    "Avg. 5Y Price Change": 0.07,
+    "Last Close": 70.96,
+    "Fair Value": 18.505137519053083,
+    "Over/UnderValued %": 283.46107899462424
   },
   {
     "Ticker": "KHC",
     "Company ": "Kraft Heinz Co",
     "Industry": "Packaged Foods",
-    "Metric": "EPS",
-    "EPS (ttm)": 2.42,
-    "Avg. 5Y Price Change": -0.07,
-    "Last Close": 25.55,
-    "Fair Value": 15.635912328817076,
-    "Over/UnderValued %": 63.40587912424658
+    "Metric": "P.Change",
+    "EPS (ttm)": -2.92,
+    "Avg. 5Y Price Change": -0.05,
+    "Last Close": 25.45,
+    "Fair Value": 9.790764654711534,
+    "Over/UnderValued %": 159.93883927904338
   },
   {
     "Ticker": "ALNY",
@@ -1094,20 +1094,20 @@
     "Industry": "Biotechnology",
     "Metric": "P.Change",
     "EPS (ttm)": 19.8,
-    "Avg. 5Y Price Change": -0.02,
-    "Last Close": 164.66,
-    "Fair Value": 73.9995856161615,
-    "Over/UnderValued %": 122.51475954757005
+    "Avg. 5Y Price Change": -0.01,
+    "Last Close": 176.94,
+    "Fair Value": 83.65902410324921,
+    "Over/UnderValued %": 111.50139138800674
   },
   {
     "Ticker": "CPRT",
     "Company ": "Copart Inc",
     "Industry": "Specialty Business Services",
     "Metric": "EPS",
-    "EPS (ttm)": 1.61,
+    "EPS (ttm)": 1.49,
     "Avg. 5Y Price Change": -0.04,
-    "Last Close": 29.66,
-    "Fair Value": 23.25694386245744,
-    "Over/UnderValued %": 27.531803728858396
+    "Last Close": 27.77,
+    "Fair Value": 23.436891308164263,
+    "Over/UnderValued %": 18.48841057826767
   }
 ]
