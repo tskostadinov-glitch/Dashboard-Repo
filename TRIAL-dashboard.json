@@ -6,9 +6,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 9.31,
     "Avg. 5Y Price Change": 0.79,
-    "Last Close": 141.22,
+    "Last Close": 141.44,
     "Fair Value": 541.0309167428026,
-    "Over/UnderValued %": -73.89797964778163
+    "Over/UnderValued %": -73.85731653719185
   },
   {
     "Ticker": "AAPL",
@@ -17,9 +17,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 8.97,
     "Avg. 5Y Price Change": 0.23,
-    "Last Close": 337.76,
+    "Last Close": 342.01,
     "Fair Value": 85.10468158027973,
-    "Over/UnderValued %": 296.8759341181355
+    "Over/UnderValued %": 301.8697839523434
   },
   {
     "Ticker": "MSFT",
@@ -28,9 +28,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 19.15,
     "Avg. 5Y Price Change": 0.1,
-    "Last Close": 452.15,
+    "Last Close": 458.76,
     "Fair Value": 301.219106410299,
-    "Over/UnderValued %": 50.10667994749105
+    "Over/UnderValued %": 52.30109585914187
   },
   {
     "Ticker": "AMZN",
@@ -39,9 +39,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 12.37,
     "Avg. 5Y Price Change": 0.11,
-    "Last Close": 264.38,
+    "Last Close": 269.62,
     "Fair Value": 257.0713356881336,
-    "Over/UnderValued %": 2.8430491063122343
+    "Over/UnderValued %": 4.88139382723316
   },
   {
     "Ticker": "MU",
@@ -50,9 +50,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 74.22,
     "Avg. 5Y Price Change": 1.56,
-    "Last Close": 806.37,
+    "Last Close": 800,
     "Fair Value": 1583.8201543562805,
-    "Over/UnderValued %": -49.08702242599402
+    "Over/UnderValued %": -49.48921455509904
   },
   {
     "Ticker": "AMD",
@@ -61,9 +61,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 4.6,
     "Avg. 5Y Price Change": 0.44,
-    "Last Close": 512.84,
+    "Last Close": 504.94,
     "Fair Value": 361.361625,
-    "Over/UnderValued %": 41.91877734665379
+    "Over/UnderValued %": 39.73260165630481
   },
   {
     "Ticker": "GOOGL",
@@ -72,9 +72,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 19.16,
     "Avg. 5Y Price Change": 0.21,
-    "Last Close": 282.49,
+    "Last Close": 290.16,
     "Fair Value": 278.08998745876096,
-    "Over/UnderValued %": 1.5822261640727087
+    "Over/UnderValued %": 4.340326184174104
   },
   {
     "Ticker": "GOOG",
@@ -83,9 +83,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 19.16,
     "Avg. 5Y Price Change": 0.2,
-    "Last Close": 278.61,
+    "Last Close": 285.87,
     "Fair Value": 278.08998745876096,
-    "Over/UnderValued %": 0.18699434164854978
+    "Over/UnderValued %": 2.79766007123603
   },
   {
     "Ticker": "AVGO",
@@ -94,9 +94,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 7.83,
     "Avg. 5Y Price Change": 1.02,
-    "Last Close": 391.05,
+    "Last Close": 399.79,
     "Fair Value": 108.38804338330715,
-    "Over/UnderValued %": 260.78702760329156
+    "Over/UnderValued %": 268.8506476550823
   },
   {
     "Ticker": "META",
@@ -105,9 +105,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 29.32,
     "Avg. 5Y Price Change": 0.22,
-    "Last Close": 712.46,
+    "Last Close": 722.49,
     "Fair Value": 471.7094737801651,
-    "Over/UnderValued %": 51.03788234111957
+    "Over/UnderValued %": 53.164191130218484
   },
   {
     "Ticker": "TSLA",
@@ -116,9 +116,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 0.91,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 393.33,
+    "Last Close": 391.54,
     "Fair Value": 28.087437890035368,
-    "Over/UnderValued %": 1300.376928432986
+    "Over/UnderValued %": 1294.0039726404073
   },
   {
     "Ticker": "WMT",
@@ -127,9 +127,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 2.61,
     "Avg. 5Y Price Change": 0.35,
-    "Last Close": 121.78,
+    "Last Close": 121.66,
     "Fair Value": 23.950623726238,
-    "Over/UnderValued %": 408.4627498305589
+    "Over/UnderValued %": 407.9617190374921
   },
   {
     "Ticker": "INTC",
@@ -138,9 +138,9 @@
     "Metric": "P.Change",
     "EPS (ttm)": -2.41,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 58.8,
-    "Fair Value": 21.841073139512446,
-    "Over/UnderValued %": 169.21754084338266
+    "Last Close": 59.2,
+    "Fair Value": 21.989651868352674,
+    "Over/UnderValued %": 169.2175408433826
   },
   {
     "Ticker": "CSCO",
@@ -149,9 +149,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.75,
     "Avg. 5Y Price Change": 0.16,
-    "Last Close": 130.97,
+    "Last Close": 131.5,
     "Fair Value": 28.89673096838357,
-    "Over/UnderValued %": 353.2346587691757
+    "Over/UnderValued %": 355.0687762704941
   },
   {
     "Ticker": "COST",
@@ -160,9 +160,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 20.76,
     "Avg. 5Y Price Change": 0.21,
-    "Last Close": 1041.02,
+    "Last Close": 1030.56,
     "Fair Value": 258.1805051409225,
-    "Over/UnderValued %": 303.2140224653216
+    "Over/UnderValued %": 299.1625934101764
   },
   {
     "Ticker": "AMAT",
@@ -171,9 +171,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 12.62,
     "Avg. 5Y Price Change": 0.25,
-    "Last Close": 328.26,
+    "Last Close": 317.75,
     "Fair Value": 139.5085351072323,
-    "Over/UnderValued %": 135.29743162143103
+    "Over/UnderValued %": 127.76384237406235
   },
   {
     "Ticker": "LRCX",
@@ -182,9 +182,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 6.71,
     "Avg. 5Y Price Change": 0.4,
-    "Last Close": 197.18,
+    "Last Close": 191.13,
     "Fair Value": 57.06844292073137,
-    "Over/UnderValued %": 245.51494645453172
+    "Over/UnderValued %": 234.91364091619155
   },
   {
     "Ticker": "NFLX",
@@ -193,9 +193,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.46,
     "Avg. 5Y Price Change": 0,
-    "Last Close": 61.53,
+    "Last Close": 63.07,
     "Fair Value": 64.13967226311581,
-    "Over/UnderValued %": -4.068733392354007
+    "Over/UnderValued %": -1.6677233066108688
   },
   {
     "Ticker": "PLTR",
@@ -204,9 +204,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.43,
     "Avg. 5Y Price Change": 1.74,
-    "Last Close": 204.26,
+    "Last Close": 207.04,
     "Fair Value": 71.05194522043763,
-    "Over/UnderValued %": 187.47981405193946
+    "Over/UnderValued %": 191.39244443999584
   },
   {
     "Ticker": "PANW",
@@ -215,9 +215,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 0.61,
     "Avg. 5Y Price Change": 0.73,
-    "Last Close": 487.45,
+    "Last Close": 493.26,
     "Fair Value": 32.68378439125719,
-    "Over/UnderValued %": 1391.412359611549
+    "Over/UnderValued %": 1409.188758851149
   },
   {
     "Ticker": "TXN",
@@ -226,9 +226,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 7.72,
     "Avg. 5Y Price Change": 0.09,
-    "Last Close": 299.9,
+    "Last Close": 299.03,
     "Fair Value": 50.897828210004256,
-    "Over/UnderValued %": 489.21963971156816
+    "Over/UnderValued %": 487.51033298749655
   },
   {
     "Ticker": "KLAC",
@@ -237,9 +237,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 4,
     "Avg. 5Y Price Change": 0.53,
-    "Last Close": 152.82,
+    "Last Close": 147.04,
     "Fair Value": 68.53413886046273,
-    "Over/UnderValued %": 122.98376041631664
+    "Over/UnderValued %": 114.55000740488943
   },
   {
     "Ticker": "LIN",
@@ -248,9 +248,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 15.05,
     "Avg. 5Y Price Change": 0.13,
-    "Last Close": 494.15,
+    "Last Close": 500.5,
     "Fair Value": 138.10608700378617,
-    "Over/UnderValued %": 257.80464910750305
+    "Over/UnderValued %": 262.402563752515
   },
   {
     "Ticker": "SPCX",
@@ -259,9 +259,9 @@
     "Metric": "P.Change",
     "EPS (ttm)": -1.01,
     "Avg. 5Y Price Change": -0.03,
-    "Last Close": 154,
-    "Fair Value": 65.74915722561089,
-    "Over/UnderValued %": 134.22353456420163
+    "Last Close": 151.77,
+    "Fair Value": 64.7970752735777,
+    "Over/UnderValued %": 134.2235345642016
   },
   {
     "Ticker": "CRWD",
@@ -270,8 +270,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": 0.09,
     "Avg. 5Y Price Change": 0.77,
-    "Last Close": 255.14,
-    "Fair Value": 2110.352177789753,
+    "Last Close": 256.12,
+    "Fair Value": 2118.458100554643,
     "Over/UnderValued %": -87.91007478821771
   },
   {
@@ -281,9 +281,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 17.24,
     "Avg. 5Y Price Change": 0.28,
-    "Last Close": 475.54,
+    "Last Close": 470.13,
     "Fair Value": 165.21816914705377,
-    "Over/UnderValued %": 187.8254870242157
+    "Over/UnderValued %": 184.55102875613937
   },
   {
     "Ticker": "TMUS",
@@ -292,9 +292,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 10.36,
     "Avg. 5Y Price Change": 0.11,
-    "Last Close": 164.96,
+    "Last Close": 168.55,
     "Fair Value": 187.12836687541363,
-    "Over/UnderValued %": -11.846609493563786
+    "Over/UnderValued %": -9.928140337901159
   },
   {
     "Ticker": "PEP",
@@ -303,9 +303,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 7.96,
     "Avg. 5Y Price Change": -0.03,
-    "Last Close": 139.37,
+    "Last Close": 136.83,
     "Fair Value": 68.42724448650426,
-    "Over/UnderValued %": 103.67618343522165
+    "Over/UnderValued %": 99.96421166277804
   },
   {
     "Ticker": "SNDK",
@@ -314,9 +314,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 15.71,
     "Avg. 5Y Price Change": 3.8,
-    "Last Close": 92.32,
+    "Last Close": 91.85,
     "Fair Value": 23.50321700514137,
-    "Over/UnderValued %": 292.797292301751
+    "Over/UnderValued %": 290.7975660519479
   },
   {
     "Ticker": "STX",
@@ -325,9 +325,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 19.11,
     "Avg. 5Y Price Change": 0.9,
-    "Last Close": 613.57,
+    "Last Close": 611.68,
     "Fair Value": 66.685070412044,
-    "Over/UnderValued %": 820.1010004319993
+    "Over/UnderValued %": 817.2667828352841
   },
   {
     "Ticker": "WDC",
@@ -336,9 +336,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 26.06,
     "Avg. 5Y Price Change": 1.29,
-    "Last Close": 365.1,
+    "Last Close": 366.45,
     "Fair Value": 689.3434082282463,
-    "Over/UnderValued %": -47.03655744843027
+    "Over/UnderValued %": -46.84071891804238
   },
   {
     "Ticker": "ADI",
@@ -347,9 +347,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 10.23,
     "Avg. 5Y Price Change": 0.19,
-    "Last Close": 367.15,
+    "Last Close": 368.22,
     "Fair Value": 123.06539981649532,
-    "Over/UnderValued %": 198.33730727520725
+    "Over/UnderValued %": 199.20676367935948
   },
   {
     "Ticker": "MRVL",
@@ -358,9 +358,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.58,
     "Avg. 5Y Price Change": 0.17,
-    "Last Close": 175.2,
+    "Last Close": 174.9,
     "Fair Value": 13.341392823556557,
-    "Over/UnderValued %": 1213.2062170499455
+    "Over/UnderValued %": 1210.957576267326
   },
   {
     "Ticker": "GILD",
@@ -369,9 +369,9 @@
     "Metric": "P.Change",
     "EPS (ttm)": -3.16,
     "Avg. 5Y Price Change": 0.3,
-    "Last Close": 156.56,
-    "Fair Value": 289.00700701625146,
-    "Over/UnderValued %": -45.82830305176777
+    "Last Close": 155.66,
+    "Fair Value": 287.34562284203946,
+    "Over/UnderValued %": -45.82830305176776
   },
   {
     "Ticker": "QCOM",
@@ -380,9 +380,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 12.7,
     "Avg. 5Y Price Change": -0.01,
-    "Last Close": 168.85,
+    "Last Close": 165.15,
     "Fair Value": 118.83580450356442,
-    "Over/UnderValued %": 42.08680683853614
+    "Over/UnderValued %": 38.97326709733042
   },
   {
     "Ticker": "ASML",
@@ -391,9 +391,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 35,
     "Avg. 5Y Price Change": 0.14,
-    "Last Close": 1434.43,
+    "Last Close": 1408.56,
     "Fair Value": 574.3385775291248,
-    "Over/UnderValued %": 149.7533782548779
+    "Over/UnderValued %": 145.24906651052385
   },
   {
     "Ticker": "BKNG",
@@ -402,8 +402,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": 9.25,
     "Avg. 5Y Price Change": 0.16,
-    "Last Close": 153.22,
-    "Fair Value": 153.22,
+    "Last Close": 151.25,
+    "Fair Value": 151.25,
     "Over/UnderValued %": 0
   },
   {
@@ -413,8 +413,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": 1.65,
     "Avg. 5Y Price Change": 0,
-    "Last Close": 165.71,
-    "Fair Value": 42.952875089602095,
+    "Last Close": 173.65,
+    "Fair Value": 45.0109634862676,
     "Over/UnderValued %": 285.79489651000006
   },
   {
@@ -424,9 +424,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 8.27,
     "Avg. 5Y Price Change": 0.06,
-    "Last Close": 417.49,
+    "Last Close": 429.9,
     "Fair Value": 82.82510716724553,
-    "Over/UnderValued %": 404.06213077029724
+    "Over/UnderValued %": 419.04551011557345
   },
   {
     "Ticker": "APP",
@@ -435,9 +435,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 14.86,
     "Avg. 5Y Price Change": 0.7,
-    "Last Close": 491.71,
+    "Last Close": 496.16,
     "Fair Value": 388.35627160211754,
-    "Over/UnderValued %": 26.6131220107529
+    "Over/UnderValued %": 27.75897707359045
   },
   {
     "Ticker": "FTNT",
@@ -446,9 +446,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.08,
     "Avg. 5Y Price Change": 0.29,
-    "Last Close": 189.82,
+    "Last Close": 195.13,
     "Fair Value": 73.01882948127536,
-    "Over/UnderValued %": 159.96034358326247
+    "Over/UnderValued %": 167.23244043515967
   },
   {
     "Ticker": "VRTX",
@@ -457,9 +457,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 15.54,
     "Avg. 5Y Price Change": 0.33,
-    "Last Close": 524.96,
+    "Last Close": 524.14,
     "Fair Value": 2929.570970334659,
-    "Over/UnderValued %": -82.080652583063
+    "Over/UnderValued %": -82.1086430297292
   },
   {
     "Ticker": "SBUX",
@@ -468,9 +468,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 2.21,
     "Avg. 5Y Price Change": 0,
-    "Last Close": 104.88,
+    "Last Close": 103.44,
     "Fair Value": 39.08111300513133,
-    "Over/UnderValued %": 168.36492600973085
+    "Over/UnderValued %": 164.68028171669107
   },
   {
     "Ticker": "ADP",
@@ -479,9 +479,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 11.29,
     "Avg. 5Y Price Change": 0.08,
-    "Last Close": 311.02,
+    "Last Close": 307.76,
     "Fair Value": 115.44668445310725,
-    "Over/UnderValued %": 169.4057447152861
+    "Over/UnderValued %": 166.58193040182766
   },
   {
     "Ticker": "ADBE",
@@ -490,9 +490,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 17.92,
     "Avg. 5Y Price Change": -0.13,
-    "Last Close": 205.09,
+    "Last Close": 202.61,
     "Fair Value": 188.34723153255155,
-    "Over/UnderValued %": 8.889309564688164
+    "Over/UnderValued %": 7.572592573511483
   },
   {
     "Ticker": "ARM",
@@ -501,9 +501,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 0.87,
     "Avg. 5Y Price Change": 0.37,
-    "Last Close": 195.25,
+    "Last Close": 197.2,
     "Fair Value": 3.0061073012081616,
-    "Over/UnderValued %": 6395.110800653341
+    "Over/UnderValued %": 6459.9787446291375
   },
   {
     "Ticker": "CEG",
@@ -512,9 +512,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 12.48,
     "Avg. 5Y Price Change": 1.04,
-    "Last Close": 273.67,
+    "Last Close": 280.73,
     "Fair Value": 93.59559938327287,
-    "Over/UnderValued %": 192.3962256807872
+    "Over/UnderValued %": 199.9393153629093
   },
   {
     "Ticker": "MELI",
@@ -523,9 +523,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 37.28,
     "Avg. 5Y Price Change": 0.09,
-    "Last Close": 1456.64,
+    "Last Close": 1488.75,
     "Fair Value": 3500.912310224513,
-    "Over/UnderValued %": -58.39255968377608
+    "Over/UnderValued %": -57.47537018702058
   },
   {
     "Ticker": "CDNS",
@@ -534,9 +534,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.03,
     "Avg. 5Y Price Change": 0.15,
-    "Last Close": 324.33,
+    "Last Close": 322.41,
     "Fair Value": 65.43748152331776,
-    "Over/UnderValued %": 395.63337776749455
+    "Over/UnderValued %": 392.69927951783046
   },
   {
     "Ticker": "CSX",
@@ -545,9 +545,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.93,
     "Avg. 5Y Price Change": 0.09,
-    "Last Close": 48.13,
+    "Last Close": 48.1,
     "Fair Value": 14.166192399832862,
-    "Over/UnderValued %": 239.75255059057267
+    "Over/UnderValued %": 239.54077879506633
   },
   {
     "Ticker": "MNST",
@@ -556,9 +556,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.11,
     "Avg. 5Y Price Change": 0.22,
-    "Last Close": 44.3,
+    "Last Close": 43.57,
     "Fair Value": 15.043872105105837,
-    "Over/UnderValued %": 194.4720593906454
+    "Over/UnderValued %": 189.61958527427586
   },
   {
     "Ticker": "MAR",
@@ -567,9 +567,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 10.02,
     "Avg. 5Y Price Change": 0.37,
-    "Last Close": 402.97,
+    "Last Close": 401.12,
     "Fair Value": 119.80158585982984,
-    "Over/UnderValued %": 236.36449560148782
+    "Over/UnderValued %": 234.8202756425262
   },
   {
     "Ticker": "DDOG",
@@ -578,9 +578,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 0.72,
     "Avg. 5Y Price Change": 0.03,
-    "Last Close": 203.12,
+    "Last Close": 204.14,
     "Fair Value": 28.994457596818968,
-    "Over/UnderValued %": 600.5476799203329
+    "Over/UnderValued %": 604.0655936339934
   },
   {
     "Ticker": "CMCSA",
@@ -589,9 +589,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.16,
     "Avg. 5Y Price Change": -0.1,
-    "Last Close": 26.62,
+    "Last Close": 26.23,
     "Fair Value": 28.374107715240704,
-    "Over/UnderValued %": -6.182071812952595
+    "Over/UnderValued %": -7.55656437467117
   },
   {
     "Ticker": "INTU",
@@ -600,9 +600,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 17.49,
     "Avg. 5Y Price Change": -0.11,
-    "Last Close": 277.76,
+    "Last Close": 276.47,
     "Fair Value": 302.7886471059317,
-    "Over/UnderValued %": -8.266045423154644
+    "Over/UnderValued %": -8.692085174753606
   },
   {
     "Ticker": "DASH",
@@ -611,9 +611,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 2.42,
     "Avg. 5Y Price Change": 0.02,
-    "Last Close": 171.67,
+    "Last Close": 175.56,
     "Fair Value": 253.30976517317504,
-    "Over/UnderValued %": -32.229221450409575
+    "Over/UnderValued %": -30.693552267920452
   },
   {
     "Ticker": "CTAS",
@@ -622,9 +622,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.07,
     "Avg. 5Y Price Change": 0.22,
-    "Last Close": 224.49,
+    "Last Close": 223.06,
     "Fair Value": 56.50093097253682,
-    "Over/UnderValued %": 297.3208868170986
+    "Over/UnderValued %": 294.7899550689207
   },
   {
     "Ticker": "ROST",
@@ -633,9 +633,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 8.59,
     "Avg. 5Y Price Change": 0.18,
-    "Last Close": 199.29,
+    "Last Close": 196.3,
     "Fair Value": 93.69630488183694,
-    "Over/UnderValued %": 112.69782223677898
+    "Over/UnderValued %": 109.50666117256117
   },
   {
     "Ticker": "MDLZ",
@@ -644,9 +644,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.17,
     "Avg. 5Y Price Change": 0.02,
-    "Last Close": 63.11,
+    "Last Close": 62.71,
     "Fair Value": 24.427369911940247,
-    "Over/UnderValued %": 158.3577365369632
+    "Over/UnderValued %": 156.7202290957528
   },
   {
     "Ticker": "HON",
@@ -655,9 +655,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 22.11,
     "Avg. 5Y Price Change": 0.03,
-    "Last Close": 227.5,
+    "Last Close": 229.6,
     "Fair Value": 149.3053652951156,
-    "Over/UnderValued %": 52.37228719163951
+    "Over/UnderValued %": 53.77880061187004
   },
   {
     "Ticker": "REGN",
@@ -666,9 +666,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 45.29,
     "Avg. 5Y Price Change": 0.11,
-    "Last Close": 1029.9,
+    "Last Close": 1029.86,
     "Fair Value": 947.6782716134269,
-    "Over/UnderValued %": 8.676122567059629
+    "Over/UnderValued %": 8.671901725324794
   },
   {
     "Ticker": "SNPS",
@@ -677,9 +677,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.66,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 480.88,
+    "Last Close": 472.57,
     "Fair Value": 80.07234603683504,
-    "Over/UnderValued %": 500.55690110388997
+    "Over/UnderValued %": 490.1787862973409
   },
   {
     "Ticker": "ORLY",
@@ -688,9 +688,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.26,
     "Avg. 5Y Price Change": 0.22,
-    "Last Close": 86.23,
+    "Last Close": 86.64,
     "Fair Value": 35.55878392488806,
-    "Over/UnderValued %": 142.49985652531413
+    "Over/UnderValued %": 143.65287683350587
   },
   {
     "Ticker": "AEP",
@@ -699,9 +699,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 6.13,
     "Avg. 5Y Price Change": 0.12,
-    "Last Close": 124,
+    "Last Close": 124.05,
     "Fair Value": 62.68274364017249,
-    "Over/UnderValued %": 97.8215898012003
+    "Over/UnderValued %": 97.90135657128143
   },
   {
     "Ticker": "PCAR",
@@ -710,9 +710,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.25,
     "Avg. 5Y Price Change": 0.18,
-    "Last Close": 103.61,
+    "Last Close": 103.51,
     "Fair Value": 56.04742328058033,
-    "Over/UnderValued %": 84.86130839827466
+    "Over/UnderValued %": 84.68288806394568
   },
   {
     "Ticker": "MPWR",
@@ -721,9 +721,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 18.15,
     "Avg. 5Y Price Change": 0.3,
-    "Last Close": 1537.67,
+    "Last Close": 1532.54,
     "Fair Value": 313.01453998446993,
-    "Over/UnderValued %": 391.2455504706877
+    "Over/UnderValued %": 389.60664896781986
   },
   {
     "Ticker": "MRNA",
@@ -732,8 +732,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": -7.1,
     "Avg. 5Y Price Change": -0.04,
-    "Last Close": 240.76,
-    "Fair Value": 97.60033269783217,
+    "Last Close": 245.66,
+    "Fair Value": 99.5867159434684,
     "Over/UnderValued %": 146.6794869904655
   },
   {
@@ -743,9 +743,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.34,
     "Avg. 5Y Price Change": 0.02,
-    "Last Close": 184.37,
+    "Last Close": 185.18,
     "Fair Value": 188.30195948259822,
-    "Over/UnderValued %": -2.088113949213355
+    "Over/UnderValued %": -1.6579537946267209
   },
   {
     "Ticker": "LITE",
@@ -754,8 +754,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": -89.47,
     "Avg. 5Y Price Change": 1.17,
-    "Last Close": 691.19,
-    "Fair Value": 12822.398321155117,
+    "Last Close": 688.78,
+    "Fair Value": 12777.689948704729,
     "Over/UnderValued %": -94.60951077413003
   },
   {
@@ -765,9 +765,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 2.91,
     "Avg. 5Y Price Change": 0.21,
-    "Last Close": 47.2,
+    "Last Close": 48.08,
     "Fair Value": 16.101470156156285,
-    "Over/UnderValued %": 193.14093397833867
+    "Over/UnderValued %": 198.60627342539243
   },
   {
     "Ticker": "PDD",
@@ -776,9 +776,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 9.49,
     "Avg. 5Y Price Change": 0.12,
-    "Last Close": 87.51,
+    "Last Close": 87.74,
     "Fair Value": 1904.5815738181846,
-    "Over/UnderValued %": -95.40529000159518
+    "Over/UnderValued %": -95.39321385830146
   },
   {
     "Ticker": "TER",
@@ -787,9 +787,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 8.71,
     "Avg. 5Y Price Change": 0.12,
-    "Last Close": 245.48,
+    "Last Close": 244.31,
     "Fair Value": 57.191818000067286,
-    "Over/UnderValued %": 329.2222359493996
+    "Over/UnderValued %": 327.1764887762662
   },
   {
     "Ticker": "NXPI",
@@ -798,9 +798,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 12.72,
     "Avg. 5Y Price Change": 0.03,
-    "Last Close": 273.59,
+    "Last Close": 272.35,
     "Fair Value": 68.08407495849882,
-    "Over/UnderValued %": 301.8414000142749
+    "Over/UnderValued %": 300.020122423655
   },
   {
     "Ticker": "FANG",
@@ -809,9 +809,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 7.31,
     "Avg. 5Y Price Change": 0.15,
-    "Last Close": 169.85,
+    "Last Close": 171.13,
     "Fair Value": 137.7362823710256,
-    "Over/UnderValued %": 23.315365476809102
+    "Over/UnderValued %": 24.244677621703502
   },
   {
     "Ticker": "FAST",
@@ -820,9 +820,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.24,
     "Avg. 5Y Price Change": 0.15,
-    "Last Close": 52.16,
+    "Last Close": 51.45,
     "Fair Value": 12.143523756711598,
-    "Over/UnderValued %": 329.52936104046165
+    "Over/UnderValued %": 323.6826231888757
   },
   {
     "Ticker": "ALAB",
@@ -831,9 +831,9 @@
     "Metric": "P.Change",
     "EPS (ttm)": 2.52,
     "Avg. 5Y Price Change": 0.47,
-    "Last Close": 240.62,
-    "Fair Value": 286.0728708343678,
-    "Over/UnderValued %": -15.888563882971052
+    "Last Close": 224.49,
+    "Fair Value": 266.89593040315526,
+    "Over/UnderValued %": -15.888563882971042
   },
   {
     "Ticker": "PYPL",
@@ -842,9 +842,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.24,
     "Avg. 5Y Price Change": -0.14,
-    "Last Close": 55.37,
+    "Last Close": 55.42,
     "Fair Value": 47.0906277315398,
-    "Over/UnderValued %": 17.58178361023406
+    "Over/UnderValued %": 17.687961850806786
   },
   {
     "Ticker": "ADSK",
@@ -853,9 +853,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 8.81,
     "Avg. 5Y Price Change": -0.01,
-    "Last Close": 222.76,
+    "Last Close": 215.97,
     "Fair Value": 2139.874778973024,
-    "Over/UnderValued %": -89.59004507231457
+    "Over/UnderValued %": -89.90735335907604
   },
   {
     "Ticker": "XEL",
@@ -864,9 +864,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 4.29,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 77.96,
+    "Last Close": 78.22,
     "Fair Value": 39.36711715921878,
-    "Over/UnderValued %": 98.03329688758716
+    "Over/UnderValued %": 98.69374656935696
   },
   {
     "Ticker": "CCEP",
@@ -875,9 +875,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 4.44,
     "Avg. 5Y Price Change": 0.25,
-    "Last Close": 116.08,
+    "Last Close": 113.86,
     "Fair Value": 49.48010523038728,
-    "Over/UnderValued %": 134.59933939006993
+    "Over/UnderValued %": 130.11268765466372
   },
   {
     "Ticker": "FER",
@@ -886,9 +886,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 0.86,
     "Avg. 5Y Price Change": 0.26,
-    "Last Close": 60.58,
+    "Last Close": 60.88,
     "Fair Value": 8.985607888845543,
-    "Over/UnderValued %": 574.1892229150367
+    "Over/UnderValued %": 577.5278951975477
   },
   {
     "Ticker": "NBIS",
@@ -897,9 +897,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 0.13,
     "Avg. 5Y Price Change": 0.82,
-    "Last Close": 106.17,
+    "Last Close": 99.37,
     "Fair Value": 3.0271928823045258,
-    "Over/UnderValued %": 3407.2096205239304
+    "Over/UnderValued %": 3182.5790712203357
   },
   {
     "Ticker": "EXC",
@@ -908,9 +908,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 2.58,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 43.43,
+    "Last Close": 43.38,
     "Fair Value": 16.669691656342174,
-    "Over/UnderValued %": 160.53271347389656
+    "Over/UnderValued %": 160.23276791382992
   },
   {
     "Ticker": "AXON",
@@ -919,9 +919,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.12,
     "Avg. 5Y Price Change": 0.27,
-    "Last Close": 440.81,
+    "Last Close": 445.76,
     "Fair Value": 65.05487099622206,
-    "Over/UnderValued %": 577.5972240811901
+    "Over/UnderValued %": 585.2061854459547
   },
   {
     "Ticker": "TTWO",
@@ -930,8 +930,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": -1.29,
     "Avg. 5Y Price Change": 0.09,
-    "Last Close": 210.01,
-    "Fair Value": 160.65093697762183,
+    "Last Close": 209.97,
+    "Fair Value": 160.6203382562319,
     "Over/UnderValued %": 30.724416521301535
   },
   {
@@ -941,9 +941,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 14.83,
     "Avg. 5Y Price Change": 0.05,
-    "Last Close": 710.73,
+    "Last Close": 719.28,
     "Fair Value": 178.83235294117648,
-    "Over/UnderValued %": 297.42808742989655
+    "Over/UnderValued %": 302.2091015245958
   },
   {
     "Ticker": "ODFL",
@@ -952,9 +952,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.56,
     "Avg. 5Y Price Change": 0.01,
-    "Last Close": 168.94,
+    "Last Close": 169.46,
     "Fair Value": 50.5555944010743,
-    "Over/UnderValued %": 234.16677620233864
+    "Over/UnderValued %": 235.19534684058425
   },
   {
     "Ticker": "PAYX",
@@ -963,9 +963,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 5.03,
     "Avg. 5Y Price Change": -0.01,
-    "Last Close": 109.81,
+    "Last Close": 107.46,
     "Fair Value": 49.2596165292414,
-    "Over/UnderValued %": 122.92093957900545
+    "Over/UnderValued %": 118.15029748802411
   },
   {
     "Ticker": "KDP",
@@ -974,9 +974,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.09,
     "Avg. 5Y Price Change": 0,
-    "Last Close": 33.32,
+    "Last Close": 32.62,
     "Fair Value": 9.370062373151963,
-    "Over/UnderValued %": 255.60062113857197
+    "Over/UnderValued %": 248.13001985414814
   },
   {
     "Ticker": "MCHP",
@@ -985,9 +985,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.32,
     "Avg. 5Y Price Change": -0.05,
-    "Last Close": 64.51,
+    "Last Close": 64.93,
     "Fair Value": 6.1774336219509625,
-    "Over/UnderValued %": 944.2847944293476
+    "Over/UnderValued %": 951.0837343403741
   },
   {
     "Ticker": "RKLB",
@@ -996,8 +996,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": -0.36,
     "Avg. 5Y Price Change": 0.7,
-    "Last Close": 59.93,
-    "Fair Value": 229.17757676551935,
+    "Last Close": 61.12,
+    "Fair Value": 233.72824114647995,
     "Over/UnderValued %": -73.84997221551184
   },
   {
@@ -1007,9 +1007,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 25.34,
     "Avg. 5Y Price Change": 0.01,
-    "Last Close": 455.39,
+    "Last Close": 450.68,
     "Fair Value": 270.5222297009344,
-    "Over/UnderValued %": 68.33736750707664
+    "Over/UnderValued %": 66.5962906258137
   },
   {
     "Ticker": "TRI",
@@ -1018,9 +1018,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 3.58,
     "Avg. 5Y Price Change": -0.02,
-    "Last Close": 100.23,
+    "Last Close": 99.1,
     "Fair Value": 68.89055935084329,
-    "Over/UnderValued %": 45.49163331589801
+    "Over/UnderValued %": 43.85135050988218
   },
   {
     "Ticker": "CRWV",
@@ -1029,8 +1029,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": -4.7,
     "Avg. 5Y Price Change": 0.06,
-    "Last Close": 55.51,
-    "Fair Value": 4.042363824979215,
+    "Last Close": 54.86,
+    "Fair Value": 3.9950293539607227,
     "Over/UnderValued %": 1273.2064307765625
   },
   {
@@ -1040,9 +1040,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 2.55,
     "Avg. 5Y Price Change": -0.07,
-    "Last Close": 79.15,
+    "Last Close": 80.29,
     "Fair Value": 46.360480147780684,
-    "Over/UnderValued %": 70.7273085776895
+    "Over/UnderValued %": 73.1862995035084
   },
   {
     "Ticker": "WDAY",
@@ -1051,9 +1051,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 4.95,
     "Avg. 5Y Price Change": -0.07,
-    "Last Close": 164.01,
+    "Last Close": 165.43,
     "Fair Value": 99.33748820021549,
-    "Over/UnderValued %": 65.10383237135666
+    "Over/UnderValued %": 66.53330278149829
   },
   {
     "Ticker": "GEHC",
@@ -1062,9 +1062,9 @@
     "Metric": "EPS",
     "EPS (ttm)": 4.74,
     "Avg. 5Y Price Change": 0.08,
-    "Last Close": 77.92,
+    "Last Close": 77.82,
     "Fair Value": 36.52546794403684,
-    "Over/UnderValued %": 113.33060022498972
+    "Over/UnderValued %": 113.05681865385905
   },
   {
     "Ticker": "MSTR",
@@ -1073,9 +1073,9 @@
     "Metric": "P.Change",
     "EPS (ttm)": -60.5,
     "Avg. 5Y Price Change": 0.004,
-    "Last Close": 59.15,
-    "Fair Value": 11.219748827083318,
-    "Over/UnderValued %": 427.19540260311345
+    "Last Close": 57.98,
+    "Fair Value": 10.997819729404748,
+    "Over/UnderValued %": 427.1954026031134
   },
   {
     "Ticker": "KHC",
@@ -1084,9 +1084,9 @@
     "Metric": "P.Change",
     "EPS (ttm)": -2.92,
     "Avg. 5Y Price Change": -0.05,
-    "Last Close": 23.49,
-    "Fair Value": 9.036741129240626,
-    "Over/UnderValued %": 159.93883927904332
+    "Last Close": 23.54,
+    "Fair Value": 9.055976423257741,
+    "Over/UnderValued %": 159.93883927904338
   },
   {
     "Ticker": "ALNY",
@@ -1095,8 +1095,8 @@
     "Metric": "P.Change",
     "EPS (ttm)": 19.8,
     "Avg. 5Y Price Change": -0.01,
-    "Last Close": 172.37,
-    "Fair Value": 81.4982818168705,
+    "Last Close": 173.27,
+    "Fair Value": 81.9238109323499,
     "Over/UnderValued %": 111.50139138800674
   },
   {
@@ -1106,8 +1106,8 @@
     "Metric": "EPS",
     "EPS (ttm)": 1.49,
     "Avg. 5Y Price Change": -0.04,
-    "Last Close": 32.31,
+    "Last Close": 33.43,
     "Fair Value": 23.436891308164263,
-    "Over/UnderValued %": 37.859580330710415
+    "Over/UnderValued %": 42.63837110664343
   }
 ]
